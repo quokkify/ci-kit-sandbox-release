@@ -5,7 +5,7 @@ release_flow: branch
 release_version_files:
   - path: version.txt
     kind: plain
-toolkit_version: v4.5.0
+toolkit_version: v4.5.1
 release_bump_minor_pre_major: true
 release_types:
   - feat
