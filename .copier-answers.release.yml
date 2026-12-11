@@ -1,0 +1,18 @@
+_commit: v4.5.1
+_src_path: https://github.com/quokkify/ci-kit.git
+module: release
+release_flow: branch
+release_version_files:
+  - path: version.txt
+    kind: plain
+toolkit_version: v4.5.1
+release_bump_minor_pre_major: true
+release_types:
+  - feat
+  - fix
+  - deps
+  - perf
+  - refactor
+  - revert
+  - chore
+release_publish_workflow: ""
