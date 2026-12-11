@@ -1,0 +1,5 @@
+_commit: v4.5.0
+_src_path: https://github.com/quokkify/ci-kit.git
+module: core
+project_name: ci-kit-sandbox-release
+toolkit_version: v4.5.0
