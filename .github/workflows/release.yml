@@ -74,6 +74,7 @@ jobs:
     with:
       tag: ${{ needs.tag-release.outputs.tag }}
       sha: ${{ needs.tag-release.outputs.sha }}
+      timeout-minutes: 5
       client-id: ${{ vars.RELEASE_APP_CLIENT_ID }}
     secrets:
       RELEASE_APP_PRIVATE_KEY: ${{ secrets.RELEASE_APP_PRIVATE_KEY }}
