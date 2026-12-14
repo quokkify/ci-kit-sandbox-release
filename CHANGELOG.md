@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.2.1](https://github.com/quokkify/ci-kit-sandbox-release/compare/v0.2.0...v0.2.1) (2026-12-14)
+
+<!-- project-toolkit:release-notes v2 source=c4ef79bc2e8dec7e090a6d477378b38f90a6ec92 -->
+**At a glance:** 1 fixed
+
+### 🐛 Fixed
+
+- **ci:** call the reusable echo workflow and shorten the back-merge wait
+
 ## [0.2.0](https://github.com/quokkify/ci-kit-sandbox-release/compare/v0.1.0...v0.2.0) (2026-12-14)
 
 <!-- project-toolkit:release-notes v2 source=fd74d9593796c3c972cf8d4129430c48d51f0191 -->
