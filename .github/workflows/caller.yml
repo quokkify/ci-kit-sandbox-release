@@ -1,0 +1,10 @@
+name: Caller
+
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  call:
+    uses: ./.github/workflows/reusable-echo.yml
