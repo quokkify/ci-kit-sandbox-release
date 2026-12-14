@@ -1,5 +1,22 @@
 # Changelog
 
+## [0.3.0](https://github.com/quokkify/ci-kit-sandbox-release/compare/v0.2.1...v0.3.0) (2026-12-14)
+
+<!-- project-toolkit:release-notes v2 source=f5fc52efb81af9b32da7c4c4c96388be8aedfd4c -->
+**At a glance:** 1 new · 1 internal
+
+### ✨ New
+
+- **sandbox:** extend the first feature and drop the orphaned caller — The first feature file gains a second line, and the caller workflow that the last back-merge left without its reusable workflow is removed, so `dev` validates again. ([#16](https://github.com/quokkify/ci-kit-sandbox-release/pull/16))
+
+<details><summary>Internal changes (1 PR)</summary>
+
+**Maintenance**
+
+- **sandbox:** remove the reusable echo workflow ([#13](https://github.com/quokkify/ci-kit-sandbox-release/pull/13))
+
+</details>
+
 ## [0.2.1](https://github.com/quokkify/ci-kit-sandbox-release/compare/v0.2.0...v0.2.1) (2026-12-14)
 
 <!-- project-toolkit:release-notes v2 source=a9a19ee11a21b2e3eab9c571c190766edb5d6179 -->
