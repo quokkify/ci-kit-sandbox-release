@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.2.2](https://github.com/quokkify/ci-kit-sandbox-release/compare/v0.2.1...v0.2.2) (2026-12-14)
+
+<!-- project-toolkit:release-notes v2 source=2dbdf9e5045dc762f25fc03e50e44cf0c40d2d0e -->
+**At a glance:** 1 fixed
+
+### 🐛 Fixed
+
+- **sandbox:** correct the first feature on main
+
 ## [0.2.1](https://github.com/quokkify/ci-kit-sandbox-release/compare/v0.2.0...v0.2.1) (2026-12-14)
 
 <!-- project-toolkit:release-notes v2 source=a9a19ee11a21b2e3eab9c571c190766edb5d6179 -->
