@@ -1,17 +1,8 @@
 # Changelog
 
-## [0.2.2](https://github.com/quokkify/ci-kit-sandbox-release/compare/v0.2.1...v0.2.2) (2026-12-14)
+## [0.3.0](https://github.com/quokkify/ci-kit-sandbox-release/compare/v0.2.2...v0.3.0) (2026-12-14)
 
-<!-- project-toolkit:release-notes v2 source=2dbdf9e5045dc762f25fc03e50e44cf0c40d2d0e -->
-**At a glance:** 1 fixed
-
-### 🐛 Fixed
-
-- **sandbox:** correct the first feature on main
-
-## [0.3.0](https://github.com/quokkify/ci-kit-sandbox-release/compare/v0.2.1...v0.3.0) (2026-12-14)
-
-<!-- project-toolkit:release-notes v2 source=f5fc52efb81af9b32da7c4c4c96388be8aedfd4c -->
+<!-- project-toolkit:release-notes v2 source=cb2370f4c320307ba05db3a923bd993a70f07cca -->
 **At a glance:** 1 new · 1 internal
 
 ### ✨ New
@@ -25,6 +16,15 @@
 - **sandbox:** remove the reusable echo workflow ([#13](https://github.com/quokkify/ci-kit-sandbox-release/pull/13))
 
 </details>
+
+## [0.2.2](https://github.com/quokkify/ci-kit-sandbox-release/compare/v0.2.1...v0.2.2) (2026-12-14)
+
+<!-- project-toolkit:release-notes v2 source=2dbdf9e5045dc762f25fc03e50e44cf0c40d2d0e -->
+**At a glance:** 1 fixed
+
+### 🐛 Fixed
+
+- **sandbox:** correct the first feature on main
 
 ## [0.2.1](https://github.com/quokkify/ci-kit-sandbox-release/compare/v0.2.0...v0.2.1) (2026-12-14)
 
