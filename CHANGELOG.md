@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.4.1](https://github.com/quokkify/ci-kit-sandbox-release/compare/v0.4.0...v0.4.1) (2026-12-14)
+
+<!-- project-toolkit:release-notes v2 source=86e005eb142780c0050b84eb9832a7a865d44af0 -->
+**At a glance:** 1 fixed
+
+### 🐛 Fixed
+
+- **ci:** call the reusable echo workflow
+
 ## [0.4.0](https://github.com/quokkify/ci-kit-sandbox-release/compare/v0.3.0...v0.4.0) (2026-12-14)
 
 <!-- project-toolkit:release-notes v2 source=c48243a5da96b2bf207790010458738056c75f7c -->
