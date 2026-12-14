@@ -2,12 +2,16 @@
 
 ## [0.2.0](https://github.com/quokkify/ci-kit-sandbox-release/compare/v0.1.0...v0.2.0) (2026-12-14)
 
-<!-- project-toolkit:release-notes v2 source=c0c97f228328247ce7bfab40c324e45937d5368c -->
-**At a glance:** 1 new
+<!-- project-toolkit:release-notes v2 source=9ec2508b743a6f5c502cb1edc801e36e8f590dd4 -->
+**At a glance:** 1 new · 1 fixed
 
 ### ✨ New
 
 - **sandbox:** add the second feature file — The sandbox now ships a second feature file, used to rehearse a release that runs through the release App. ([#7](https://github.com/quokkify/ci-kit-sandbox-release/pull/7))
+
+### 🐛 Fixed
+
+- **sandbox:** add the reusable echo workflow — The sandbox gains a reusable echo workflow, added as a fix before the release to rehearse a cherry-pick onto the release branch. ([#9](https://github.com/quokkify/ci-kit-sandbox-release/pull/9))
 
 ## 0.1.0 (2026-12-11)
 
