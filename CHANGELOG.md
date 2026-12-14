@@ -1,5 +1,22 @@
 # Changelog
 
+## [0.4.0](https://github.com/quokkify/ci-kit-sandbox-release/compare/v0.3.0...v0.4.0) (2026-12-14)
+
+<!-- project-toolkit:release-notes v2 source=c48243a5da96b2bf207790010458738056c75f7c -->
+**At a glance:** 1 new · 1 internal
+
+### ✨ New
+
+- **ci:** add a reusable echo workflow — Adds a reusable workflow that prints one line. It is the fixture of rehearsal scenario 10. ([#22](https://github.com/quokkify/ci-kit-sandbox-release/pull/22))
+
+<details><summary>Internal changes (1 PR)</summary>
+
+**Maintenance**
+
+- **ci-kit:** update the template to v4.5.2 ([#21](https://github.com/quokkify/ci-kit-sandbox-release/pull/21))
+
+</details>
+
 ## [0.3.0](https://github.com/quokkify/ci-kit-sandbox-release/compare/v0.2.2...v0.3.0) (2026-12-14)
 
 <!-- project-toolkit:release-notes v2 source=cb2370f4c320307ba05db3a923bd993a70f07cca -->
